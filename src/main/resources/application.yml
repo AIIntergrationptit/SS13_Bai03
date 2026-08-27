@@ -1,0 +1,15 @@
+spring:
+  main:
+    banner-mode: "off"
+  application:
+    name: mcp-tool-registry-logistics
+
+logging:
+  config: classpath:logback-spring.xml
+
+mcp:
+  servers:
+    postgres:
+      connection-string: "postgresql://postgres:postgres@localhost:5432/rikkei_logistics_db"
+    filesystem:
+      path: "C:/data/logistics/"
